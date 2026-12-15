@@ -227,3 +227,5 @@
 "src/contrib/xtable_1.8-4.tar.gz","0a7da6c3b34b2974110a7d00fe9afa79","unverified","5abec0e8c27865ef0880f1d19c9f9ca7cc0fd24eadaa72bcd270c3fb4075fd1c"
 "src/contrib/yaml_2.3.7.tar.gz","38607c0b966d0b3b6c4f00419d251c8d","unverified","d20cb219e0f9c48aba02f132f81cfa9ecda5e22c925e36726840218ed56680ab"
 "src/contrib/zip_2.3.0.tar.gz","4f4294028c8902df55475b69a249c06c","unverified","33eba844922af9981732ee6ec1582d46cf04c562344f09a0f0f14a22c6f74543"
+"bin/windows/contrib/4.1/encharter_0.14.zip","0568ffa01d2481741702e5bb23675a0a","built","370c800eedcb4a7a64f71162318373bb770cd1f43ec903dd5ae27eb0db821b35"
+"bin/windows/contrib/4.1/openxlsx2_1.32.zip","69cffdbe95ff1f2680e30ad8a3f9a5c6","built","89fcf0f36e0908dec31e20c6b67ee033ffc00351ed645a8f5bf5ae162a9ec28a"
