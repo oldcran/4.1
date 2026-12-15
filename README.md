@@ -4,7 +4,7 @@ A static, CRAN-like repository holding the R 4.1 Windows binaries (and matching 
 
 ## Create it
 
-1. Create the repository `oldcran/4.1` and copy `build_oldcran.R` into it.
+1. Create the repository `oldcran/oldcran.github.io` and copy `build_oldcran.R` into it.
 2. Edit `mine` (GitHub packages whose DESCRIPTION is read) and `extra` at the top of the script.
 3. Run in the repository root:
 
@@ -15,7 +15,7 @@ A static, CRAN-like repository holding the R 4.1 Windows binaries (and matching 
    This reads `Depends`, `Imports`, `LinkingTo` and `Suggests` of every package in `mine`, resolves hard dependencies recursively against the archive, downloads the binaries (`bin/windows/contrib/4.1`), fetches the sources of the same versions from cran.r-project.org (`src/contrib`), and writes the `PACKAGES` indices. The archive has no source index, so only packages with a binary there are resolved. Packages listed in `cran_src` (openxlsx2, encharter) are added as current CRAN sources only, since no 4.1 binaries exist for them. Anything else is reported as a warning and skipped.
 4. Commit and push the result, then enable Pages (Settings > Pages > Deploy from branch > `main`, `/ (root)`).
 
-The repository URL is then `https://oldcran.github.io/4.1/4.1`.
+The repository URL is then `https://oldcran.github.io/4.1`.
 
 Another R version works the same way: set `rver` and run again. The output goes to its own `<rver>/` directory.
 
@@ -24,7 +24,7 @@ Another R version works the same way: set `rver` and run again. The output goes 
 Set the mirror per matrix entry and pass it to `setup-r`:
 
 ```yaml
-          - {os: windows-latest, r: '4.1', cran: 'https://oldcran.github.io/4.1/4.1'}
+          - {os: windows-latest, r: '4.1', cran: 'https://oldcran.github.io/4.1'}
 ```
 
 ```yaml
@@ -53,5 +53,5 @@ Add the new package to `mine` or `extra`, rerun the script and commit. Existing 
 
 ## Notes
 
-- Without Pages, `https://raw.githubusercontent.com/oldcran/4.1/main/4.1` also works as a repository URL.
+- Without Pages, `https://raw.githubusercontent.com/oldcran/oldcran.github.io/main/4.1` also works as a repository URL.
 - GitHub limits a Pages site to 1 GB. The script prints the total size at the end.
