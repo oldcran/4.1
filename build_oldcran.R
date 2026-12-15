@@ -124,7 +124,8 @@ for (p in cran_src) {
                 mode = "wb", quiet = TRUE)
 }
 
-keep_zip <- paste0(pkgs, "_", db[pkgs, "Version"], ".zip")
+keep_zip <- c(paste0(pkgs, "_", db[pkgs, "Version"], ".zip"),
+              paste0(cran_src, "_", cur[cran_src, "Version"], ".zip"))
 keep_tar <- c(paste0(pkgs, "_", db[pkgs, "Version"], ".tar.gz"),
               paste0(cran_src, "_", cur[cran_src, "Version"], ".tar.gz"))
 all_zip <- list.files(bin_dir, pattern = "\\.zip$")
