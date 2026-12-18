@@ -14,7 +14,8 @@ mine <- c(
   "JanMarvin/readspss",
   "JanMarvin/spaghetti",
   "JanMarvin/odsx",
-  "JanMarvin/V8n"
+  "JanMarvin/V8n",
+  "JanMarvin/diffr2"
 )
 extra <- c("rcmdcheck", "sessioninfo")
 

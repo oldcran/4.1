@@ -340,6 +340,15 @@ License: GPL (>= 2)
 MD5sum: 27fa1c4bebbd27ab12b3277309a13aca
 NeedsCompilation: yes
 
+Package: htmlwidgets
+Version: 1.6.2
+Imports: grDevices, htmltools (>= 0.5.4), jsonlite (>= 0.9.16), yaml, knitr (>= 1.8), rmarkdown
+Suggests: testthat
+Enhances: shiny (>= 1.1)
+License: MIT + file LICENSE
+MD5sum: c0654628b49868ed9c56e0570265271d
+NeedsCompilation: no
+
 Package: httpcode
 Version: 0.3.0
 Suggests: testthat
@@ -756,6 +765,13 @@ License: MIT + file LICENSE
 MD5sum: 125f24470bdd8d62fe94298f00bf8010
 NeedsCompilation: no
 
+Package: rstudioapi
+Version: 0.14
+Suggests: testthat, knitr, rmarkdown, clipr, covr
+License: MIT + file LICENSE
+MD5sum: a4fbbac748b2a07a895556316a8a525a
+NeedsCompilation: no
+
 Package: rvg
 Version: 0.3.2
 Depends: R (>= 3.0)
@@ -934,6 +950,15 @@ Version: 1.1-0
 Depends: R (>= 2.9.0)
 License: MIT + file LICENSE
 MD5sum: 35a52b617712f0c3241a0e070f4a20f9
+NeedsCompilation: yes
+
+Package: V8
+Version: 4.3.0
+Imports: Rcpp (>= 0.12.12), jsonlite (>= 1.0), curl (>= 1.0), utils
+LinkingTo: Rcpp
+Suggests: testthat, knitr, rmarkdown
+License: MIT + file LICENSE
+MD5sum: 2b26390e3711989de30a2f807e94bd15
 NeedsCompilation: yes
 
 Package: vctrs
